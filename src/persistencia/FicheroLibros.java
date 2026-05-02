@@ -28,7 +28,7 @@ public class FicheroLibros {
 
     public static File rutaCarpeta = new File(ruta + separator + "data");
 
-    private static File rutaArchivo = new File(rutaCarpeta + separator + "Videojuegos.txt");
+    private static File rutaArchivo = new File(rutaCarpeta + separator + "Libreria.txt");
 
     public static void crear() {
 
